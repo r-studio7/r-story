@@ -17,8 +17,47 @@
 
 window.FILMS_DATA = [
   {
-    id: "copenhagen",              // Travel Journal や Little Joys から参照する名前（半角英小文字）
-    youtube: "https://youtu.be/ZhzrqosA1ms",   // ★ いちばん上 ＝ Home と Films で大きく表示
+    id: "tokyo-christmas",         // Travel Journal や Little Joys から参照する名前（半角英小文字）
+    youtube: "https://youtu.be/T94hU2I7BRk",   // ★ いちばん上 ＝ Home と Films で大きく表示
+    title: {
+      en: "Tokyo Christmas Illuminations — Harry Potter × Marunouchi, Omotesando & Tokyo Station, Jazz",
+      ja: "東京クリスマスイルミネーション — ハリー・ポッター×丸の内、表参道と東京駅、ジャズ"
+    },
+    description: {
+      en: "Christmas lights in Tokyo — the Harry Potter × Marunouchi illuminations, Omotesando and Tokyo Station, set to jazz.",
+      ja: "東京のクリスマスイルミネーション。ハリー・ポッター×丸の内、表参道、東京駅をジャズとともに。"
+    },
+    journal: ""                    // 関連する Travel Journal の都市 id（なければ ""）
+  },
+  {
+    id: "paris-part2",
+    youtube: "https://youtu.be/-PoE2P81cVU",
+    title: {
+      en: "Paris Travel Vlog Part 2 — Eiffel Tower Fireworks, Monet’s Garden & the Water Lilies at the Orangerie",
+      ja: "パリ旅行Vlog Part 2 — エッフェル塔の花火、モネの庭、オランジュリー美術館の睡蓮"
+    },
+    description: {
+      en: "Fireworks at the Eiffel Tower, Monet’s garden and the Water Lilies at the Musée de l’Orangerie.",
+      ja: "エッフェル塔の花火、モネの庭、そしてオランジュリー美術館の睡蓮。"
+    },
+    journal: ""
+  },
+  {
+    id: "paris-part1",
+    youtube: "https://youtu.be/LU_PG7aXiSc",
+    title: {
+      en: "Paris Travel Vlog Part 1 — La Galerie Dior, Ritz Breakfast, Merci, Fondation Cartier, Notre-Dame",
+      ja: "パリ旅行Vlog Part 1 — ラ・ギャラリー・ディオール、リッツの朝食、Merci、カルティエ財団、ノートルダム"
+    },
+    description: {
+      en: "La Galerie Dior, breakfast at the Ritz, the Merci concept store, Fondation Cartier and Notre-Dame.",
+      ja: "ラ・ギャラリー・ディオール、リッツでの朝食、セレクトショップ Merci、カルティエ財団、そしてノートルダム大聖堂。"
+    },
+    journal: ""
+  },
+  {
+    id: "copenhagen",
+    youtube: "https://youtu.be/ZhzrqosA1ms",
     title: {
       en: "Copenhagen Travel Vlog — Café, Design, Michelin Smørrebrød, Canal Cruise, Tivoli, Nyhavn",
       ja: "コペンハーゲン旅行Vlog — カフェ、デザイン、ミシュランのスモーブロー、運河クルーズ、チボリ公園、ニューハウン"
