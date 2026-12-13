@@ -6,26 +6,27 @@
        例: "https://www.youtube.com/watch?v=XXXXXXXXXXX"
            "https://youtu.be/XXXXXXXXXXX" でもOK
      ・サムネイル画像はYouTubeから自動で表示されます（APIキー不要）。
-     ・いちばん上の動画が「最新の動画」として大きく表示されます。
+     ・いちばん上の動画が Films ページで大きく表示されます。
 
    ■ URLが空欄の動画について
      ・config.js の showSetupHints が true の間は「動画のURLが未設定です」と表示されます。
      ・false にすると、未設定の動画はサイトに表示されません（偽のリンクは出ません）。
 
-   ■ 新しい動画は、いちばん上に追加してください（いちばん上が「最新の動画」になります）。
+   ■ ここに並べた順番が、そのままサイトの表示順になります（好きな位置に追加してOK）。
+     ホームのカルーセル（index.html の Films）は別に書かれているので、そちらも同じ順に並べてください。
    ========================================================= */
 
 window.FILMS_DATA = [
   {
-    id: "tokyo-christmas",         // Travel Journal や Little Joys から参照する名前（半角英小文字）
-    youtube: "https://youtu.be/T94hU2I7BRk",   // ★ いちばん上 ＝ Home と Films で大きく表示
+    id: "paris-part1",         // Travel Journal や Little Joys から参照する名前（半角英小文字）
+    youtube: "https://youtu.be/LU_PG7aXiSc",   // ★ いちばん上 ＝ Films で大きく表示
     title: {
-      en: "Tokyo Christmas Illuminations — Harry Potter × Marunouchi, Omotesando & Tokyo Station, Jazz",
-      ja: "東京クリスマスイルミネーション — ハリー・ポッター×丸の内、表参道と東京駅、ジャズ"
+      en: "Paris Travel Vlog Part 1 — La Galerie Dior, Ritz Breakfast, Merci, Fondation Cartier, Notre-Dame",
+      ja: "パリ旅行Vlog Part 1 — ラ・ギャラリー・ディオール、リッツの朝食、Merci、カルティエ財団、ノートルダム"
     },
     description: {
-      en: "Christmas lights in Tokyo — the Harry Potter × Marunouchi illuminations, Omotesando and Tokyo Station, set to jazz.",
-      ja: "東京のクリスマスイルミネーション。ハリー・ポッター×丸の内、表参道、東京駅をジャズとともに。"
+      en: "La Galerie Dior, breakfast at the Ritz, the Merci concept store, Fondation Cartier and Notre-Dame.",
+      ja: "ラ・ギャラリー・ディオール、リッツでの朝食、セレクトショップ Merci、カルティエ財団、そしてノートルダム大聖堂。"
     },
     journal: ""                    // 関連する Travel Journal の都市 id（なければ ""）
   },
@@ -43,17 +44,17 @@ window.FILMS_DATA = [
     journal: ""
   },
   {
-    id: "paris-part1",
-    youtube: "https://youtu.be/LU_PG7aXiSc",
+    id: "copenhagen-museums",
+    youtube: "https://youtu.be/jUdUummmonA",
     title: {
-      en: "Paris Travel Vlog Part 1 — La Galerie Dior, Ritz Breakfast, Merci, Fondation Cartier, Notre-Dame",
-      ja: "パリ旅行Vlog Part 1 — ラ・ギャラリー・ディオール、リッツの朝食、Merci、カルティエ財団、ノートルダム"
+      en: "Copenhagen Travel Vlog — Museum, Coffee, Food, New Hotel, Noma Projects Shop, Ny Carlsberg, Aamanns",
+      ja: "コペンハーゲン旅行Vlog — ミュージアム、コーヒー、食、新しいホテル、Noma Projects Shop、Ny Carlsberg、Aamanns"
     },
     description: {
-      en: "La Galerie Dior, breakfast at the Ritz, the Merci concept store, Fondation Cartier and Notre-Dame.",
-      ja: "ラ・ギャラリー・ディオール、リッツでの朝食、セレクトショップ Merci、カルティエ財団、そしてノートルダム大聖堂。"
+      en: "Museums, coffee and good food — a new hotel, the Noma Projects shop, Ny Carlsberg and Aamanns.",
+      ja: "ミュージアム、コーヒー、おいしい食事。新しいホテル、Noma Projects のショップ、Ny Carlsberg、Aamanns へ。"
     },
-    journal: ""
+    journal: "copenhagen"
   },
   {
     id: "copenhagen",
@@ -65,32 +66,6 @@ window.FILMS_DATA = [
     description: {
       en: "Cafés, Danish design, a Michelin smørrebrød lunch, a canal cruise, Tivoli Gardens and Nyhavn.",
       ja: "カフェ、デンマークデザイン、ミシュランのスモーブローのランチ、運河クルーズ、チボリ公園、そしてニューハウン。"
-    },
-    journal: "copenhagen"          // 関連する Travel Journal の都市 id（なければ ""）
-  },
-  {
-    id: "copenhagen-day4",
-    youtube: "https://youtu.be/UkC7dm9h0-M",
-    title: {
-      en: "Copenhagen Travel Vlog Day 4 — Why I Fell in Love with Copenhagen: Bakeries, Michelin & Design",
-      ja: "コペンハーゲン旅行Vlog 4日目 — コペンハーゲンに恋した理由：ベーカリー、ミシュラン、デザイン"
-    },
-    description: {
-      en: "Day 4 in Copenhagen — bakeries, a Michelin meal and Danish design, and why this city stole my heart.",
-      ja: "コペンハーゲン4日目。ベーカリー、ミシュランの食事、デンマークデザイン。この街に心をつかまれた理由。"
-    },
-    journal: "copenhagen"
-  },
-  {
-    id: "copenhagen-museums",
-    youtube: "https://youtu.be/jUdUummmonA",
-    title: {
-      en: "Copenhagen Travel Vlog — Museum, Coffee, Food, New Hotel, Noma Projects Shop, Ny Carlsberg, Aamanns",
-      ja: "コペンハーゲン旅行Vlog — ミュージアム、コーヒー、食、新しいホテル、Noma Projects Shop、Ny Carlsberg、Aamanns"
-    },
-    description: {
-      en: "Museums, coffee and good food — a new hotel, the Noma Projects shop, Ny Carlsberg and Aamanns.",
-      ja: "ミュージアム、コーヒー、おいしい食事。新しいホテル、Noma Projects のショップ、Ny Carlsberg、Aamanns へ。"
     },
     journal: "copenhagen"
   },
@@ -106,5 +81,31 @@ window.FILMS_DATA = [
       ja: "デザイン好きのための1日。アルネ・ヤコブセン、フィン・ユール、ルイジアナ近代美術館、そして道中のカフェ。"
     },
     journal: "copenhagen"
+  },
+  {
+    id: "copenhagen-day4",
+    youtube: "https://youtu.be/UkC7dm9h0-M",
+    title: {
+      en: "Copenhagen Travel Vlog Day 4 — Why I Fell in Love with Copenhagen: Bakeries, Michelin & Design",
+      ja: "コペンハーゲン旅行Vlog 4日目 — コペンハーゲンに恋した理由：ベーカリー、ミシュラン、デザイン"
+    },
+    description: {
+      en: "Day 4 in Copenhagen — bakeries, a Michelin meal and Danish design, and why this city stole my heart.",
+      ja: "コペンハーゲン4日目。ベーカリー、ミシュランの食事、デンマークデザイン。この街に心をつかまれた理由。"
+    },
+    journal: "copenhagen"
+  },
+  {
+    id: "tokyo-christmas",
+    youtube: "https://youtu.be/T94hU2I7BRk",
+    title: {
+      en: "Tokyo Christmas Illuminations — Harry Potter × Marunouchi, Omotesando & Tokyo Station, Jazz",
+      ja: "東京クリスマスイルミネーション — ハリー・ポッター×丸の内、表参道と東京駅、ジャズ"
+    },
+    description: {
+      en: "Christmas lights in Tokyo — the Harry Potter × Marunouchi illuminations, Omotesando and Tokyo Station, set to jazz.",
+      ja: "東京のクリスマスイルミネーション。ハリー・ポッター×丸の内、表参道、東京駅をジャズとともに。"
+    },
+    journal: ""
   }
 ];
